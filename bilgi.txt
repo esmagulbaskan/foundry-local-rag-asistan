@@ -1,0 +1,4 @@
+Proje Adı: Microsoft Foundry Local RAG Asistanı
+Amacı: Bu proje, internet bağlantısı olmadan tamamen bilgisayar üzerinde yerel olarak çalışan ve kullanıcının belgelerinden bilgi çekerek soruları yanıtlayan bir yapay zeka asistanıdır.
+Kullanılan Teknolojiler: Python, Microsoft Foundry Local SDK, Qwen ve Phi dil modelleri, SQLite veritabanı.
+Geliştirici Notu: Bu sistemi sıfırdan hiç Python bilmeyen bir mühendislik öğrencisi, doğru parçaları birleştirerek geliştirmiştir.

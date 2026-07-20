@@ -18,3 +18,6 @@ Standart yapay zeka modelleri bilmedikleri konularda halüsinasyon görebilir (b
 1. Gerekli kütüphaneleri yükleyin:
    ```bash
    pip install foundry-local-sdk
+## 📸 Programın Çalışma Ekranı
+<img width="1825" height="325" alt="Ekran görüntüsü 2026-07-20 145044" src="https://github.com/user-attachments/assets/c3334e39-f354-47f5-9a49-fa26ed1d4fd4" />
+
